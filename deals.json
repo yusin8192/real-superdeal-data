@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 3,
+  "updatedAt": "2026-12-27T21:05:00+09:00",
+  "updatedLabel": "2026.12.27 21:05",
+  "lastVerifiedLabel": "12/27 21:05",
+  "dateChip": "12/27 21:05 검증",
+  "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
+  "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
+  "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-27 21시 쿠팡 판매가·가격 기록 재검증",
+  "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
+  "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
+  "deals": [
+    {
+      "id": "cheonha-sausage-2pack",
+      "productId": 8194744735,
+      "name": "천하장사 오리지날 간식 소시지 990g, 2개",
+      "option": "990g × 2봉 (15g×66개입)",
+      "image": "/deals/cheonha.jpg",
+      "badge": "14개월 기록 최저",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "38회 기록 최저 · 타 판매처 대비 8,660원↓",
+      "price": 14770,
+      "unit": {
+        "label": "한 봉지당",
+        "value": 7385
+      },
+      "extraUnits": [
+        {
+          "label": "100g당",
+          "value": 746
+        }
+      ],
+      "compare": {
+        "label": "다른 판매처 최저 (롯데ON)",
+        "value": 23430
+      },
+      "defenseAmount": 8660,
+      "defenseBasis": "다른 판매처 최저 23,430원 대비",
+      "evidence": [
+        "가격 기록 38회(2025.02.15~2026.12.27) 중 가장 낮은 가격이에요. 평소 21,600원(12/15) → 12/6 18,130원 → 오늘 14,770원",
+        "다른 판매처 최저 23,430원(롯데ON) · 11번가 30,980원 · 지마켓 31,860원보다 8,660원 이상 저렴해요",
+        "1개(8,130원)를 두 번 사면 16,260원 — 2개 묶음이 1,490원 더 쌉니다",
+        "990g × 2봉(15g×66개입) 기준 한 봉지당 7,385원 · 100g당 746원",
+        "쿠팡 현재가 14,770원 · 로켓배송 확인 (20:03 재확인)"
+      ],
+      "verifiedAt": "2026-12-27 14:00",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jOE9d6eKiG"
+    },
+    {
+      "id": "mainormal-mayo-1pack",
+      "productId": 6109064976,
+      "name": "마이노멀 저당 마요네즈 260g, 1개",
+      "option": "260g × 1개 · 2개입 묶음보다 싱글 단가가 낮아요",
+      "image": "/deals/mayo.jpg",
+      "badge": "단가 역전",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": true,
+      "summary": "단가 역전 · 2개입 묶음 대비 5,530원↓",
+      "price": 6060,
+      "unit": {
+        "label": "개당",
+        "value": 6060
+      },
+      "extraUnits": [
+        {
+          "label": "100g당",
+          "value": 2331
+        }
+      ],
+      "compare": {
+        "label": "2개입 묶음(17,650원) 개당",
+        "value": 8825
+      },
+      "defenseAmount": 5530,
+      "defenseBasis": "2개입 묶음(17,650원) 대신 1개입 2번(12,120원) 기준",
+      "evidence": [
+        "같은 상품 2개입 묶음 17,650원(개당 8,825원)보다 1개입을 두 번 사는 12,120원이 5,530원 싸요 — 단가 역전",
+        "평소 평균 8,732원 대비 2,672원↓(30.6%) · 11번가 10,890원+배송비 3,000원 대비 7,830원↓",
+        "260g 1개 기준 개당 6,060원 · 100g당 2,331원",
+        "2개입 묶음 가격(17,650원)은 12/26 기록 기준 · 오늘 1개입 현재가는 20:03 재확인",
+        "쿠팡 현재가 6,060원 · 로켓배송 확인"
+      ],
+      "verifiedAt": "2026-12-26 12:35",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jO3AZJJM0y"
+    },
+    {
+      "id": "yonsei-gwachae-yellow-24",
+      "productId": 7951115839,
+      "name": "연세유업 과채데이 음료 옐로우 190ml, 24개",
+      "option": "190ml × 24팩 (총 4,560ml)",
+      "image": "/deals/yonsei.jpg",
+      "badge": "타 판매글 대비 최저",
+      "badgeTone": "blue",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "쿠팡 타 판매글 대비 3,620원 이상↓",
+      "price": 9980,
+      "unit": {
+        "label": "한 팩당",
+        "value": 416
+      },
+      "extraUnits": [
+        {
+          "label": "100ml당",
+          "value": 219
+        }
+      ],
+      "compare": {
+        "label": "쿠팡 다른 판매글 최저 (24개)",
+        "value": 13600
+      },
+      "defenseAmount": 3620,
+      "defenseBasis": "쿠팡 다른 판매글 13,600원 대비",
+      "evidence": [
+        "쿠팡 다른 판매글 24개 가격 13,600~16,300원 대비 3,620원 이상 저렴해요",
+        "오늘 10:57에 올라온 핫딜 · 가격 기록 1회차(12/27) — 기록 시작일이 오늘인 신상품 딜",
+        "190ml × 24팩 = 4,560ml · 한 팩당 416원 · 100ml당 219원",
+        "쿠팡 현재가 9,980원 · 로켓배송 확인 (20:03 재확인)"
+      ],
+      "verifiedAt": "2026-12-27 11:00",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jOskhWfIuO"
+    },
+    {
+      "id": "pogon-earmask-1plus1",
+      "productId": 9782016047,
+      "name": "포그온 일체형 귀마개 방한 마스크 1+1",
+      "option": "1+1 구성 (총 2개)",
+      "image": "/deals/pogon.jpg",
+      "badge": "18회 기록 최저",
+      "badgeTone": "green",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "18회 기록 최저 · 8,400원 대비 17.9%↓",
+      "price": 6900,
+      "unit": {
+        "label": "한 개당",
+        "value": 3450
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "12/9까지 기록 가격",
+        "value": 8400
+      },
+      "defenseAmount": 1500,
+      "defenseBasis": "12/9까지 기록 가격 8,400원 대비",
+      "evidence": [
+        "가격 기록 18회(11/22~12/27) 중 최저 — 12/9까지 8,400원 → 12/26부터 6,900원 (17.9%↓)",
+        "1+1 구성이라 한 개당 3,450원 · 기록상 제일 싼 가격",
+        "쿠팡 현재가 6,900원 · 로켓배송 확인 (20:03 재확인)"
+      ],
+      "verifiedAt": "2026-12-27 14:00",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jOFeLUD5Ii"
+    },
+    {
+      "id": "happydays-hotpack-60",
+      "productId": 7746926863,
+      "name": "해피데이 포켓형 대용량 핫팩 150g, 60개",
+      "option": "150g × 60개",
+      "image": "/deals/hotpack.jpg",
+      "badge": "13회 기록 최저",
+      "badgeTone": "green",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "13회 기록 최저 · 직전 최저 대비 230원↓",
+      "price": 25570,
+      "unit": {
+        "label": "개당",
+        "value": 426
+      },
+      "extraUnits": [
+        {
+          "label": "100g당",
+          "value": 284
+        }
+      ],
+      "compare": {
+        "label": "직전 최저 (12/2)",
+        "value": 25800
+      },
+      "defenseAmount": 230,
+      "defenseBasis": "직전 최저 25,800원(12/2) 대비",
+      "evidence": [
+        "쿠팡 판매가 기록 13회(11/17~12/26) 중 최저 — 최고 29,470원(11/20~23) → 25,570원(12/26)",
+        "직전 최저 25,800원(12/2) 대비 230원↓ · 기록 최고가 29,470원 대비 3,900원↓",
+        "150g × 60개 · 개당 약 426원 · 100g당 284원",
+        "쿠팡 현재가 25,570원 · 로켓배송 확인 (20:03 재확인)"
+      ],
+      "verifiedAt": "2026-12-26 23:00",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jNztkOUo8W"
+    },
+    {
+      "id": "illiyoon-lotion-175",
+      "productId": 9039379842,
+      "name": "일리윤 세라마이드 아토 로션 175ml, 1개",
+      "option": "175ml × 1개 · 리뷰 154,560개",
+      "image": "/deals/illiyoon.jpg",
+      "badge": "2달 기록 최저",
+      "badgeTone": "blue",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "2달 기록 최저 · 평소 대비 22.8%↓",
+      "price": 6100,
+      "unit": {
+        "label": "100ml당",
+        "value": 3486
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "평소 가격 (11/10~12/15)",
+        "value": 7900
+      },
+      "defenseAmount": 1800,
+      "defenseBasis": "평소 7,900원(11/10~12/15) 대비",
+      "tip": "단가 판독: 같은 상품 508ml는 15,000원(100ml당 2,953원) — 100ml당으로 보면 175ml(3,486원)보다 533원 싸요.",
+      "evidence": [
+        "가격 기록: 11/10~12/15 7,900원 → 12/18~21 7,690원 → 12/22~27 6,100원 (7,900원 대비 22.8%↓, 최근 2달 기록 최저)",
+        "175ml 1개 기준 100ml당 3,486원 · 리뷰 154,560개 상품",
+        "쿠팡 현재가 6,100원 · 로켓배송 확인 (20:03 재확인)"
+      ],
+      "verifiedAt": "2026-12-27 06:55",
+      "recheckedAt": "2026-12-27 20:03",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jN8tC8IvpA"
+    },
+    {
+      "id": "lipton-icetea-peach-1-5kg",
+      "productId": 7778899675,
+      "name": "립톤 아이스티 믹스 복숭아맛 1.5kg, 1개",
+      "option": "1.5kg 1개입 · 10g당 77원",
+      "image": "/deals/lipton.jpg",
+      "badge": "골드박스 특가",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "골드박스 특가 · 직전 13,500원 대비 1,880원↓ (13.9%)",
+      "price": 11620,
+      "unit": {
+        "label": "10g당",
+        "value": 77
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/10)",
+        "value": 13500
+      },
+      "defenseAmount": 1880,
+      "defenseBasis": "직전 기록 13,500원(12/10) 대비",
+      "evidence": [
+        "12/27 쿠팡 골드박스 특가 — 일반회원가 11,620원 (정가 22,900원 대비 49%↓ · 와우회원가 10,450원)",
+        "직전 기록 13,500원(12/10)·13,500원(11/24) 대비 1,880원↓ (13.9%) · 최근 23일 추적 기록 중 91%의 날보다 낮은 가격",
+        "1.5kg 1개입 · 10g당 77원 · 리뷰 8만 6천 개 이상",
+        "올해 1월에는 8,500원까지 내려간 적이 있어 전체 기간 최저 기록은 아니에요",
+        "쿠팡 현재가 11,620원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn2Xkp1U"
+    },
+    {
+      "id": "hankkitongsal-chickenball-mix",
+      "productId": 8499354077,
+      "name": "한끼통살 닭가슴살 볼 5종 x 2개 믹스세트 (냉동)",
+      "option": "5종 × 2개 = 10개입 · 한 개당 8,950원",
+      "image": "/deals/chickenball.jpg",
+      "badge": "기록 최저가",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "기록 최저가 · 직전 19,900원 대비 2,000원↓ (10.1%)",
+      "price": 17900,
+      "unit": {
+        "label": "한 개당",
+        "value": 8950
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/8)",
+        "value": 19900
+      },
+      "defenseAmount": 2000,
+      "defenseBasis": "직전 기록 19,900원(12/8) 대비",
+      "evidence": [
+        "가격 기록 3회(11/22 19,900원 → 12/8 19,900원 → 12/27 17,900원) 중 최저 — 직전 기록 대비 2,000원↓ (10.1%)",
+        "5종 × 2개 = 10개입 · 한 개당 8,950원 · [로켓프레시] 냉동 간편식",
+        "12/27 쿠팡 골드박스 딜",
+        "쿠팡 현재가 17,900원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn22Fg3U"
+    },
+    {
+      "id": "yeongju-apple-small-30",
+      "productId": 8274982913,
+      "name": "영주마실 못난이 사과 소과 23~30개입",
+      "option": "23~30개입 · 한 개당 약 444원 · 로켓프레시",
+      "image": "/deals/apple.jpg",
+      "badge": "기록 최저가",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "기록 최저가 · 직전 15,770원 대비 2,450원↓ (15.5%)",
+      "price": 13320,
+      "unit": {
+        "label": "한 개당",
+        "value": 444
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/9)",
+        "value": 15770
+      },
+      "defenseAmount": 2450,
+      "defenseBasis": "직전 기록 15,770원(12/9) 대비",
+      "evidence": [
+        "가격 기록 3회(11/15 18,660원 → 12/9 15,770원 → 12/27 13,320원) 중 최저 — 최고 기록 대비 5,340원↓(28.6%), 직전 기록 대비 2,450원↓(15.5%)",
+        "23~30개입 · 한 개당 약 444원 · [로켓프레시]",
+        "12/27 쿠팡 골드박스 딜",
+        "쿠팡 현재가 13,320원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn28LwTQ"
+    },
+    {
+      "id": "pyeongchangsu-2l-24",
+      "productId": 8157269016,
+      "name": "평창수 무라벨 생수 2L, 24개",
+      "option": "2L × 24병 (48L) · 한 병당 580원",
+      "image": "/deals/pyeongchangsu.jpg",
+      "badge": "골드박스 최저",
+      "badgeTone": "green",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "직전 16,170원 대비 2,250원↓ (13.9%) · 정가 대비 34%↓",
+      "price": 13920,
+      "unit": {
+        "label": "한 병당",
+        "value": 580
+      },
+      "extraUnits": [
+        {
+          "label": "100ml당",
+          "value": 29
+        }
+      ],
+      "compare": {
+        "label": "직전 기록 가격 (12/18)",
+        "value": 16170
+      },
+      "defenseAmount": 2250,
+      "defenseBasis": "직전 기록 16,170원(12/18) 대비",
+      "evidence": [
+        "가격 기록 8회(11/12~12/27) 중 최저 — 12/9 16,900원 → 12/18 16,170원 → 12/20~27 13,920원 (직전 대비 2,250원↓, 13.9%)",
+        "12/20 쿠팡 골드박스 특가 상품 — 일반회원가 13,920원 (정가 21,200원 대비 34%↓ · 와우회원가 13,090원)",
+        "2L × 24병 = 48L · 한 병당 580원 · 100ml당 29원 · 리뷰 9,999+개",
+        "올해 12/6에 10,900원까지 내려간 적이 있어 전체 기간 최저가는 아니에요",
+        "쿠팡 현재가 13,920원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3gxiAm"
+    },
+    {
+      "id": "bebesoup-signature-wipes",
+      "productId": 9282937725,
+      "name": "베베숲 시그니처 블루 에코 유아물티슈 캡형",
+      "option": "캡형 · 쿠팡 최저가 옵션",
+      "image": "/deals/bebesoup.jpg",
+      "badge": "31일 기록 최저",
+      "badgeTone": "blue",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "31일 기록 최저 · 직전 13,900원 대비 3,930원↓ (28.3%)",
+      "price": 9970,
+      "compare": {
+        "label": "직전 기록 가격 (12/24)",
+        "value": 13900
+      },
+      "defenseAmount": 3930,
+      "defenseBasis": "직전 기록 13,900원(12/24) 대비",
+      "evidence": [
+        "가격 기록 10회(12/1~12/27) 중 최저 — 12/1~21 10,490원 → 12/22~24 13,900원 → 12/25~27 9,970원",
+        "31일(99회 확인) 기록에서도 최저 9,970원 · 평균 10,859원 대비 889원↓(8.2%)",
+        "출산/유아동 카테고리 베스트 34위",
+        "쿠팡 현재가 9,970원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3mog8W"
+    },
+    {
+      "id": "onthebody-footshampoo-refill",
+      "productId": 7398402281,
+      "name": "온더바디 코튼풋 발을 씻자 풋샴푸 레몬민트향 에코 리필팩",
+      "option": "에코 리필팩 · 쿠팡 최저가 옵션",
+      "image": "/deals/footshampoo.jpg",
+      "badge": "42일 기록 최저",
+      "badgeTone": "blue",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "42일 기록 최저 · 직전 10,900원 대비 400원↓ (3.7%)",
+      "price": 10500,
+      "compare": {
+        "label": "직전 기록 가격 (12/26)",
+        "value": 10900
+      },
+      "defenseAmount": 400,
+      "defenseBasis": "직전 기록 10,900원(12/26) 대비",
+      "evidence": [
+        "가격 기록 42회(11/13~12/27) 중 최저 — 11/13~12/26 10,900원(36회)·10,710원(5회) → 12/27 10,500원",
+        "직전 기록 10,900원 대비 400원↓(3.7%) · 뷰티 카테고리 베스트 27위",
+        "쿠팡 현재가 10,500원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3rj3wO"
+    },
+    {
+      "id": "clear-kitchen-towel-70x10",
+      "productId": 6403298900,
+      "name": "클리어 한장씩 뽑아쓰는 간편한 행주티슈 70매, 10팩",
+      "option": "70매 × 10팩 (총 700매) · 100매당 1,910원",
+      "image": "/deals/clear.jpg",
+      "badge": "11회 기록 최저",
+      "badgeTone": "blue",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "기록 최저가 · 직전 13,790원 대비 420원↓ (3.1%)",
+      "price": 13370,
+      "unit": {
+        "label": "100매당",
+        "value": 1910
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (11/20)",
+        "value": 13790
+      },
+      "defenseAmount": 420,
+      "defenseBasis": "직전 기록 13,790원 대비",
+      "evidence": [
+        "가격 기록 11회(11/13~12/24) 중 최저 — 11/13~11/20 13,790원 → 12/15~12/27 13,370원 (420원↓, 3.1%)",
+        "70매 × 10팩 = 700매 · 100매당 1,910원 · 주방용품 카테고리 베스트 74위",
+        "쿠팡 현재가 13,370원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3wBPPg"
+    },
+    {
+      "id": "monalisa-kitchentowel-250x12",
+      "productId": 7572829529,
+      "name": "모나리자 스마트 다용도 키친타올 250매, 12개",
+      "option": "250매 × 12롤 · 100매당 374원",
+      "image": "/deals/monalisa.jpg",
+      "badge": "44회 기록 최저",
+      "badgeTone": "blue",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "44회 기록 최저 · 직전 12,730원 대비 1,500원↓ (11.8%)",
+      "price": 11230,
+      "unit": {
+        "label": "100매당",
+        "value": 374
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/25)",
+        "value": 12730
+      },
+      "defenseAmount": 1500,
+      "defenseBasis": "직전 기록 12,730원(12/25) 대비",
+      "evidence": [
+        "가격 기록 44회(11/12~12/27) 중 최저 — 11,230원(30회)과 12,730원(11회)을 오간 상품, 12/25 12,730원 → 12/26~27 11,230원 (1,500원↓, 11.8%)",
+        "250매 × 12롤 · 100매당 374원",
+        "쿠팡 현재가 11,230원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3zmFsy"
+    },
+    {
+      "id": "prog-latex-gloves",
+      "productId": 6715674951,
+      "name": "프로그 라텍스 컴포트 고무장갑",
+      "option": "라텍스 컴포트 · 쿠팡 최저가 옵션",
+      "image": "/deals/prog.jpg",
+      "badge": "기록 최저가",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "기록 최저가 · 직전 5,520원 대비 1,600원↓ (29.0%)",
+      "price": 3920,
+      "compare": {
+        "label": "직전 기록 가격 (12/19)",
+        "value": 5520
+      },
+      "defenseAmount": 1600,
+      "defenseBasis": "직전 기록 5,520원(12/19) 대비",
+      "evidence": [
+        "가격 기록 6회(12/17~12/27) 중 최저 — 12/17~19 5,520원 → 12/26~27 3,920원 (1,600원↓, 29.0%)",
+        "최근 30일 평균 4,987원 대비 1,067원↓ · 주방용품 순위 ▲31",
+        "쿠팡 현재가 3,920원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3DhwQe"
+    },
+    {
+      "id": "kleenex-kitchentowel-120",
+      "productId": 8291072955,
+      "name": "크리넥스 안심 키친타올 120매",
+      "option": "120매 · 100매당 3,083원",
+      "image": "/deals/kleenex.jpg",
+      "badge": "36회 기록 최저",
+      "badgeTone": "green",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "36회 기록 최저 · 직전 4,500원 대비 800원↓ (17.8%)",
+      "price": 3700,
+      "unit": {
+        "label": "100매당",
+        "value": 3083
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/25)",
+        "value": 4500
+      },
+      "defenseAmount": 800,
+      "defenseBasis": "직전 기록 4,500원(12/25) 대비",
+      "evidence": [
+        "가격 기록 36회(11/12~12/27) 중 최저 — 12/25 4,500원 → 12/26~27 3,700원 (800원↓, 17.8%) · 기록상 3,700원은 이번까지 5회",
+        "최근 30일 평균 4,332원 대비 632원↓(14.6%) · 100매당 3,083원 · 주방용품 순위 ▲11",
+        "쿠팡 현재가 3,700원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3GmNqe"
+    },
+    {
+      "id": "protectyou-fur-slipper",
+      "productId": 9194737123,
+      "name": "프로텍트유 남성 빅사이즈 체크 털슬리퍼",
+      "option": "남성 빅사이즈 체크 털슬리퍼 · 쿠팡 최저가 옵션",
+      "image": "/deals/slipper.jpg",
+      "badge": "18회 기록 최저",
+      "badgeTone": "green",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "18일 기록 최저 · 직전 14,400원 대비 1,000원↓ (6.9%)",
+      "price": 13400,
+      "compare": {
+        "label": "직전 기록 가격 (12/25)",
+        "value": 14400
+      },
+      "defenseAmount": 1000,
+      "defenseBasis": "직전 기록 14,400원(12/25) 대비",
+      "evidence": [
+        "가격 기록 18회(12/8~12/27) 중 최저 — 12/8~25 14,400원 → 12/27 13,400원 (1,000원↓, 6.9%)",
+        "겨울 실내용 남성 빅사이즈 체크 털슬리퍼",
+        "쿠팡 현재가 13,400원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3LhOVg"
+    },
+    {
+      "id": "rotima-humidifier-4l",
+      "productId": 9039184892,
+      "name": "Rotima 대용량 초음파 가습기 4L",
+      "option": "4L · 무소음·무드등·간편 통세척",
+      "image": "/deals/rotima.jpg",
+      "badge": "기록 최저가",
+      "badgeTone": "green",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "기록 최저가 · 직전 26,900원 대비 2,000원↓ (7.4%)",
+      "price": 24900,
+      "unit": {
+        "label": "100ml당",
+        "value": 622.5
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/16)",
+        "value": 26900
+      },
+      "defenseAmount": 2000,
+      "defenseBasis": "직전 기록 26,900원(12/16) 대비",
+      "evidence": [
+        "가격 기록 3회(12/15 26,900원 → 12/16 26,900원 → 12/27 24,900원) 중 최저 — 직전 기록 대비 2,000원↓ (7.4%)",
+        "4L 대용량 초음파 가습기 · 무소음·무드등·간편 통세척 · 100ml당 622.5원",
+        "쿠팡 현재가 24,900원 · 로켓배송 확인 (12/27 21:05)"
+      ],
+      "verifiedAt": "2026-12-27 21:05",
+      "recheckedAt": "2026-12-27 21:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jQNn3P3tG8"
+    }
+  ]
+}
