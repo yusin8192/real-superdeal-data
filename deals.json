@@ -1,17 +1,94 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T09:25:00+09:00",
-  "updatedLabel": "2026.12.29 09:25",
-  "lastVerifiedLabel": "12/29 09:25",
-  "dateChip": "12/29 09:25 검증",
+  "updatedAt": "2026-12-29T12:20:00+09:00",
+  "updatedLabel": "2026.12.29 12:20",
+  "lastVerifiedLabel": "12/29 12:20",
+  "dateChip": "12/29 12:20 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 09시 쿠팡 판매가 검증 (신규 2종 추가)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 12시 쿠팡 판매가 검증 (신규 2종 추가)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "innisfree-bija-set",
+      "productId": 8878911821,
+      "name": "이니스프리 비자 트러블 토너 170ml + 25ml + 로션 100ml + 25ml 세트, 1세트",
+      "option": "토너 170ml+25ml · 로션 100ml+25ml · 1세트",
+      "image": "/deals/innisfree_bija_set.jpg",
+      "badge": "기록 최저가",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "기록 최저가 · 평소 19,240원 대비 5,850원↓ (30.4%)",
+      "price": 13390,
+      "unit": {
+        "label": "세트당",
+        "value": 13390
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "평소 가격 (12/28 관측)",
+        "value": 19240
+      },
+      "defenseAmount": 5850,
+      "defenseBasis": "평소 19,240원(12/28) 대비",
+      "tip": "보습이 약해서 단독으로 쓰면 당긴다는 평이 많아요. 로션이나 크림을 덧발라야 해요.",
+      "evidence": [
+        "평소 19,240원(12/28) · 최근 3주 평균 19,268원 → 13,390원 (30.4%↓·5,850원↓)",
+        "종전 관측 최저 14,920원(로우차트)·16,350원(굿Buy 12/11)보다 1,530~2,960원↓",
+        "정가 35,000원 · 토너 170ml+25ml + 로션 100ml+25ml · 쿠팡 다른 세트 판매글 17,700~19,240원",
+        "리뷰 1,500+개 · 평점 4.8 · 로켓배송",
+        "쿠팡파트너스 API 현재가 13,390원 · 로켓배송 확인 (12/29 12:11) · 핫딜 게시글 표기 12,720원(쿠폰가 추정)"
+      ],
+      "verifiedAt": "2026-12-29 12:00",
+      "recheckedAt": "2026-12-29 12:11",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jRPGNc6Zjw"
+    },
+    {
+      "id": "sonatural-setting-fixer",
+      "productId": 8771829083,
+      "name": "쏘내추럴 올 데이 타이트 메이크업 세팅 픽서 35ml, 1개",
+      "option": "35ml × 1개 · 2개입(개당 7,870원)보다 1개입이 저렴",
+      "image": "/deals/ssn_fixer.jpg",
+      "badge": "단가 역전",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": true,
+      "summary": "단가 역전 · 2개입보다 4,000원↓ · 평소 7,870원 대비 25%↓",
+      "price": 5870,
+      "unit": {
+        "label": "개당",
+        "value": 5870
+      },
+      "extraUnits": [
+        {
+          "label": "10ml당",
+          "value": 1677
+        }
+      ],
+      "compare": {
+        "label": "2개입(15,740원) 개당",
+        "value": 7870
+      },
+      "defenseAmount": 4000,
+      "defenseBasis": "2개입(15,740원) 대신 1개입 2번(11,740원) 기준",
+      "tip": "향이 강해서 호불호가 갈리고, 반쯤 쓰면 분사가 굵게 나온다는 평이 있어요.",
+      "evidence": [
+        "1개입 5,870원(개당 5,870원) vs 2개입 15,740원·3개입 23,610원·4개입 31,480원(개당 7,870원) — 1개입이 개당 제일 싸요",
+        "1개를 두 번 사면 11,740원으로 2개입(15,740원)보다 4,000원 저렴 — 단가 역전",
+        "평소 7,870원(12/28) → 5,870원 (25.4%↓·2,000원↓) · 종전 최저 7,280~7,300원보다 1,410원↓",
+        "리뷰 31,912개 · 평점 4.7 · 로켓배송",
+        "쿠팡파트너스 API 현재가 5,870원 · 로켓배송 확인 (12/29 12:11)"
+      ],
+      "verifiedAt": "2026-12-29 12:00",
+      "recheckedAt": "2026-12-29 12:11",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jRPGM91IJw"
+    },
     {
       "id": "sinjimoru-car-charger",
       "productId": 73154981,
