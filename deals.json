@@ -1,17 +1,58 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T12:20:00+09:00",
-  "updatedLabel": "2026.12.29 12:20",
-  "lastVerifiedLabel": "12/29 12:20",
-  "dateChip": "12/29 12:20 검증",
+  "updatedAt": "2026-12-29T15:20:00+09:00",
+  "updatedLabel": "2026.12.29 15:20",
+  "lastVerifiedLabel": "12/29 15:20",
+  "dateChip": "12/29 15:20 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 12시 쿠팡 판매가 검증 (신규 2종 추가)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 15시 쿠팡 판매가 검증 (신규 1종 추가)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "baf-mini-partybox-yellow",
+      "productId": 8520329992,
+      "name": "바프 미니 파티박스 옐로우 5종, 500g, 1개",
+      "option": "500g(20g×25봉) · 5종 아몬드",
+      "image": "/deals/baf_partybox.jpg",
+      "badge": "쿠폰할인 42%",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "정가 24,900원 → 쿠폰가 14,220원 · 직전 17,900원 대비 3,680원↓ (20.6%)",
+      "price": 14220,
+      "unit": {
+        "label": "100g당",
+        "value": 2844
+      },
+      "extraUnits": [
+        {
+          "label": "한 봉지당",
+          "value": 569
+        }
+      ],
+      "compare": {
+        "label": "정가 (쿠폰할인 전)",
+        "value": 24900
+      },
+      "defenseAmount": 10680,
+      "defenseBasis": "정가 24,900원 대비",
+      "tip": "와사비·마늘빵 맛은 향이 강해 호불호가 갈리고, 뜯으면 순삭되는 게 단점이에요.",
+      "evidence": [
+        "정가 24,900원 → 쿠폰할인 42% 14,220원 (쿠팡 베스트100 표기, 12/29)",
+        "직전까지 17,900원(12/17~12/28) → 오늘 14,220원 (20.6%↓·3,680원↓)",
+        "최근 2개월 관측 최고 18,900원(11/19) · 평균 16,779원 · 종전 최저 14,930원(12/16)보다 710원↓",
+        "500g(20g×25봉) 5종 아몬드 구성 · 100g당 2,844원 · 리뷰 4,490개 평점 5.0 · 로켓배송",
+        "쿠팡파트너스 API 현재가 14,220원 · 로켓배송 확인 (12/29 15:12) · 핫딜 게시글 최종가 13,490원(추가 쿠폰 적용 추정)"
+      ],
+      "verifiedAt": "2026-12-29 15:00",
+      "recheckedAt": "2026-12-29 15:12",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jR2DmZT6s0"
+    },
     {
       "id": "innisfree-bija-set",
       "productId": 8878911821,
@@ -678,39 +719,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn3DhwQe"
-    },
-    {
-      "id": "kleenex-kitchentowel-120",
-      "productId": 8291072955,
-      "name": "크리넥스 안심 키친타올 120매",
-      "option": "120매 · 100매당 3,083원",
-      "image": "/deals/kleenex.jpg",
-      "badge": "36회 기록 최저",
-      "badgeTone": "green",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "36회 기록 최저 · 직전 4,500원 대비 800원↓ (17.8%)",
-      "price": 3700,
-      "unit": {
-        "label": "100매당",
-        "value": 3083
-      },
-      "extraUnits": [],
-      "compare": {
-        "label": "직전 기록 가격 (12/25)",
-        "value": 4500
-      },
-      "defenseAmount": 800,
-      "defenseBasis": "직전 기록 4,500원(12/25) 대비",
-      "evidence": [
-        "가격 기록 36회(11/12~12/27) 중 최저 — 12/25 4,500원 → 12/26~27 3,700원 (800원↓, 17.8%) · 기록상 3,700원은 이번까지 5회",
-        "최근 30일 평균 4,332원 대비 632원↓(14.6%) · 100매당 3,083원 · 주방용품 순위 ▲11",
-        "쿠팡 현재가 3,700원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3GmNqe"
     }
   ]
 }
