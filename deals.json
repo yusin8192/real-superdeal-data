@@ -1,17 +1,59 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T15:20:00+09:00",
-  "updatedLabel": "2026.12.29 15:20",
-  "lastVerifiedLabel": "12/29 15:20",
-  "dateChip": "12/29 15:20 검증",
+  "updatedAt": "2026-12-29T19:20:00+09:00",
+  "updatedLabel": "2026.12.29 19:20",
+  "lastVerifiedLabel": "12/29 19:20",
+  "dateChip": "12/29 19:20 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 15시 쿠팡 판매가 검증 (신규 1종 추가)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 19시 쿠팡 판매가 검증 (신규 1종 추가)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "goseul-rice-36",
+      "productId": 6956057174,
+      "name": "오뚜기 식감만족 고슬고슬된밥, 210g, 36개",
+      "option": "210g × 36개 · 1개당 885원 · 24개(29,400원)보다 개당 저렴",
+      "image": "/deals/goseul_rice.jpg",
+      "badge": "단가 역전",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": true,
+      "summary": "단가 역전 · 24개(개당 1,225원)보다 28%↓ · 어제 37,750원 대비 5,880원↓ (15.6%)",
+      "price": 31870,
+      "unit": {
+        "label": "100g당",
+        "value": 422
+      },
+      "extraUnits": [
+        {
+          "label": "1개당",
+          "value": 885
+        }
+      ],
+      "compare": {
+        "label": "직전 기록 가격 (12/28)",
+        "value": 37750
+      },
+      "defenseAmount": 5880,
+      "defenseBasis": "직전 기록 37,750원(12/28) 대비",
+      "tip": "유통기한이 짧은 편이라 빨리 먹어야 하고, 반찬 없이 그냥 먹기엔 밍밍하다는 평이 있어요.",
+      "evidence": [
+        "어제 관측 37,750원(12/28) → 오늘 31,870원 (15.6%↓·5,880원↓) · 다나와 최저 41,490원(12/22) 대비 9,620원↓(23.2%)",
+        "단가 역전: 36개 31,870원(1개당 885원·100g당 422원) vs 24개 29,400원(1개당 1,225원)·45개 47,180원(1개당 1,048원)·18개 22,650원(1개당 1,258원) — 36개가 개당 제일 싸요",
+        "가격 기록 18회(2026.04~12/29) · 최고 44,690원(10/13) · 최근 3주 평균 38,474원 대비 6,604원↓(17.2%)",
+        "210g × 36개 · 1개당 885원 · 100g당 422원 · 리뷰 957개 · 로켓배송",
+        "다른 판매처 최저 41,960원(11번가)·41,970원(옥션)보다 10,000원 이상 저렴",
+        "쿠팡 현재가 31,870원 · 로켓배송 확인 (12/29 19:15)"
+      ],
+      "verifiedAt": "2026-12-29 19:00",
+      "recheckedAt": "2026-12-29 19:15",
+      "rocket": true,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4905534&pageKey=6956057174&itemId=18170745916&vendorItemId=85320130766&traceid=V0-153-0cac623339dcb5b4&requestid=20261229191510000169760530&token=31850C%7CMIXED&pt=0&slot=8"
+    },
     {
       "id": "baf-mini-partybox-yellow",
       "productId": 8520329992,
@@ -691,34 +733,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn3zmFsy"
-    },
-    {
-      "id": "prog-latex-gloves",
-      "productId": 6715674951,
-      "name": "프로그 라텍스 컴포트 고무장갑",
-      "option": "라텍스 컴포트 · 쿠팡 최저가 옵션",
-      "image": "/deals/prog.jpg",
-      "badge": "기록 최저가",
-      "badgeTone": "red",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "기록 최저가 · 직전 5,520원 대비 1,600원↓ (29.0%)",
-      "price": 3920,
-      "compare": {
-        "label": "직전 기록 가격 (12/19)",
-        "value": 5520
-      },
-      "defenseAmount": 1600,
-      "defenseBasis": "직전 기록 5,520원(12/19) 대비",
-      "evidence": [
-        "가격 기록 6회(12/17~12/27) 중 최저 — 12/17~19 5,520원 → 12/26~27 3,920원 (1,600원↓, 29.0%)",
-        "최근 30일 평균 4,987원 대비 1,067원↓ · 주방용품 순위 ▲31",
-        "쿠팡 현재가 3,920원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3DhwQe"
     }
   ]
 }
