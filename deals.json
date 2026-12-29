@@ -711,67 +711,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn3GmNqe"
-    },
-    {
-      "id": "protectyou-fur-slipper",
-      "productId": 9194737123,
-      "name": "프로텍트유 남성 빅사이즈 체크 털슬리퍼",
-      "option": "남성 빅사이즈 체크 털슬리퍼 · 쿠팡 최저가 옵션",
-      "image": "/deals/slipper.jpg",
-      "badge": "18회 기록 최저",
-      "badgeTone": "green",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "18일 기록 최저 · 직전 14,400원 대비 1,000원↓ (6.9%)",
-      "price": 13400,
-      "compare": {
-        "label": "직전 기록 가격 (12/25)",
-        "value": 14400
-      },
-      "defenseAmount": 1000,
-      "defenseBasis": "직전 기록 14,400원(12/25) 대비",
-      "evidence": [
-        "가격 기록 18회(12/8~12/27) 중 최저 — 12/8~25 14,400원 → 12/27 13,400원 (1,000원↓, 6.9%)",
-        "겨울 실내용 남성 빅사이즈 체크 털슬리퍼",
-        "쿠팡 현재가 13,400원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3LhOVg"
-    },
-    {
-      "id": "rotima-humidifier-4l",
-      "productId": 9039184892,
-      "name": "Rotima 대용량 초음파 가습기 4L",
-      "option": "4L · 무소음·무드등·간편 통세척",
-      "image": "/deals/rotima.jpg",
-      "badge": "기록 최저가",
-      "badgeTone": "green",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "기록 최저가 · 직전 26,900원 대비 2,000원↓ (7.4%)",
-      "price": 24900,
-      "unit": {
-        "label": "100ml당",
-        "value": 622.5
-      },
-      "extraUnits": [],
-      "compare": {
-        "label": "직전 기록 가격 (12/16)",
-        "value": 26900
-      },
-      "defenseAmount": 2000,
-      "defenseBasis": "직전 기록 26,900원(12/16) 대비",
-      "evidence": [
-        "가격 기록 3회(12/15 26,900원 → 12/16 26,900원 → 12/27 24,900원) 중 최저 — 직전 기록 대비 2,000원↓ (7.4%)",
-        "4L 대용량 초음파 가습기 · 무소음·무드등·간편 통세척 · 100ml당 622.5원",
-        "쿠팡 현재가 24,900원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3P3tG8"
     }
   ]
 }
