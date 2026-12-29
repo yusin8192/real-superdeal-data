@@ -1,17 +1,88 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T21:05:00+09:00",
-  "updatedLabel": "2026.12.27 21:05",
-  "lastVerifiedLabel": "12/27 21:05",
-  "dateChip": "12/27 21:05 검증",
+  "updatedAt": "2026-12-29T09:25:00+09:00",
+  "updatedLabel": "2026.12.29 09:25",
+  "lastVerifiedLabel": "12/29 09:25",
+  "dateChip": "12/29 09:25 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-27 21시 쿠팡 판매가·가격 기록 재검증",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 09시 쿠팡 판매가 검증 (신규 2종 추가)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "sinjimoru-car-charger",
+      "productId": 73154981,
+      "name": "신지모루 퀵차지 3.0 듀얼 고속 차량용 충전기",
+      "option": "USB-A QC 3.0 2포트 · 입력 12~24V · 혼합색상",
+      "image": "/deals/sinjimoru.jpg",
+      "badge": "기록상 최저가",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "9회 기록 최저 · 평소 9,900원 대비 3,950원↓ (39.9%)",
+      "price": 5950,
+      "unit": {
+        "label": "개당",
+        "value": 5950
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "평소 가격 (11/12~12/16)",
+        "value": 9900
+      },
+      "defenseAmount": 3950,
+      "defenseBasis": "평소 9,900원(11/12~12/16) 대비",
+      "tip": "USB-C(PD) 포트는 없어요. C to C 초고속 충전이 필요하면 USB-C 모델을 보세요.",
+      "evidence": [
+        "가격 기록 9회(11/12~12/16 9,900원) → 12/28부터 5,950원 (39.9%↓·3,950원↓) · 90일 관측 최저가",
+        "90일 최고 11,150원 · 최근 3주 평균 9,147원 · 90일 중 이 가격 이하였던 날 4일",
+        "다른 판매처 최저 10,900원(배송비 별도) · 공식몰 판매가 9,900원(소비자가 14,900원)보다 3,950원 저렴",
+        "USB-A QC 3.0 2포트 · 입력 12~24V · KC 인증 · 리뷰 26,386개 평점 5.0",
+        "쿠팡파트너스 API 현재가 5,950원 · 로켓배송 확인 (12/29 09:18)"
+      ],
+      "verifiedAt": "2026-12-29 09:00",
+      "recheckedAt": "2026-12-29 09:18",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jRDeUz3ZFB"
+    },
+    {
+      "id": "dobble-boardgame",
+      "productId": 8479043887,
+      "name": "행복한바오밥 도블 보드게임, 1개",
+      "option": "1개 · 6세 이상 · 2~8명 · 15분",
+      "image": "/deals/dobble.jpg",
+      "badge": "128일 기록 최저",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "128일 기록 최저 · 직전 16,370원 대비 2,870원↓ (17.5%)",
+      "price": 13500,
+      "unit": {
+        "label": "개당",
+        "value": 13500
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "직전 기록 가격 (12/12)",
+        "value": 16370
+      },
+      "defenseAmount": 2870,
+      "defenseBasis": "직전 기록 16,370원(12/12) 대비",
+      "evidence": [
+        "가격 기록 11회(11/28 17,600원 → 12/5~12/12 16,370원 → 12/27부터 13,500원) 중 최저 — 128일 관측 역대최저",
+        "최고 18,500원 · 평소 중앙값 17,500원 대비 23%↓ · 최근 3주 평균 16,781원 대비 19%↓",
+        "다른 판매처 최저 20,000원(배송비 별도) 대비 6,500원 이상 저렴",
+        "6세 이상 · 2~8명 · 15분 · 리뷰 4,038개 평점 4.9",
+        "쿠팡 판매가 13,500원 · 로켓배송 확인 (12/29 08:23)"
+      ],
+      "verifiedAt": "2026-12-29 09:00",
+      "recheckedAt": "2026-12-29 08:23",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jRDeUGafvw"
+    },
     {
       "id": "cheonha-sausage-2pack",
       "productId": 8194744735,
