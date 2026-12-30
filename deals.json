@@ -1,17 +1,53 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T19:20:00+09:00",
-  "updatedLabel": "2026.12.29 19:20",
-  "lastVerifiedLabel": "12/29 19:20",
-  "dateChip": "12/29 19:20 검증",
+  "updatedAt": "2026-12-30T09:30:00+09:00",
+  "updatedLabel": "2026.12.30 09:30",
+  "lastVerifiedLabel": "12/30 09:30",
+  "dateChip": "12/30 09:30 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-29 19시 쿠팡 판매가 검증 (신규 1종 추가)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-30 09시 쿠팡 판매가 검증 (신규 1종 추가)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "ondex-winter-mask-1plus1",
+      "productId": 8395153130,
+      "name": "온덱스 겨울 대형 방한 마스크 1+1",
+      "option": "1+1 (총 2개) · 1개당 2,900원 · 블랙",
+      "image": "/deals/ondex_mask.jpg",
+      "badge": "역대최저가",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "역대최저가 · 평소 8,720원 대비 2,920원↓ (33.5%) · 1개당 2,900원",
+      "price": 5800,
+      "unit": {
+        "label": "개당",
+        "value": 2900
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "평소 가격 (11월~12/24)",
+        "value": 8720
+      },
+      "defenseAmount": 2920,
+      "defenseBasis": "평소 8,720원 대비",
+      "tip": "얼굴이 작은 사람에게는 크다는 평이 있고, 코를 누르는 느낌이 든다는 후기가 있어요.",
+      "evidence": [
+        "가격 기록 27회(11/14~12/30) 중 최저 — 11월~12/24 8,720원·8,400원 → 12/25부터 5,800원 (33.5%↓·2,920원↓)",
+        "1+1 구성이라 한 개당 2,900원 · 입 앞 메쉬 통기 구조 · 귀 부분 기모 · KC 인증",
+        "최근 3주 평균 7,733원 대비 1,933원↓(25%) · 관측 최고가 12,800원 대비 7,000원↓",
+        "리뷰 1,992개 · 평점 4.5 · 로켓배송",
+        "쿠팡 현재가 5,800원 · 로켓배송 확인 (12/30 08:11)"
+      ],
+      "verifiedAt": "2026-12-30 09:00",
+      "recheckedAt": "2026-12-30 09:23",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jTiwKWtyrA"
+    },
     {
       "id": "goseul-rice-36",
       "productId": 6956057174,
@@ -700,39 +736,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn3wBPPg"
-    },
-    {
-      "id": "monalisa-kitchentowel-250x12",
-      "productId": 7572829529,
-      "name": "모나리자 스마트 다용도 키친타올 250매, 12개",
-      "option": "250매 × 12롤 · 100매당 374원",
-      "image": "/deals/monalisa.jpg",
-      "badge": "44회 기록 최저",
-      "badgeTone": "blue",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "44회 기록 최저 · 직전 12,730원 대비 1,500원↓ (11.8%)",
-      "price": 11230,
-      "unit": {
-        "label": "100매당",
-        "value": 374
-      },
-      "extraUnits": [],
-      "compare": {
-        "label": "직전 기록 가격 (12/25)",
-        "value": 12730
-      },
-      "defenseAmount": 1500,
-      "defenseBasis": "직전 기록 12,730원(12/25) 대비",
-      "evidence": [
-        "가격 기록 44회(11/12~12/27) 중 최저 — 11,230원(30회)과 12,730원(11회)을 오간 상품, 12/25 12,730원 → 12/26~27 11,230원 (1,500원↓, 11.8%)",
-        "250매 × 12롤 · 100매당 374원",
-        "쿠팡 현재가 11,230원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3zmFsy"
     }
   ]
 }
