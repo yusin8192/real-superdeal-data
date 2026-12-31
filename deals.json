@@ -1,17 +1,60 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-30T19:20:00+09:00",
-  "updatedLabel": "2026.12.30 19:20",
-  "lastVerifiedLabel": "12/30 19:15",
-  "dateChip": "12/30 19:15 검증",
+  "updatedAt": "2026-12-31T09:06:00+09:00",
+  "updatedLabel": "2026.12.31 09:06",
+  "lastVerifiedLabel": "12/31 09:05",
+  "dateChip": "12/31 09:05 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-30 19시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 09시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "pulmuone-balsamic-dressing-2pack",
+      "productId": 6563663762,
+      "name": "풀무원 발사믹 올리브유 드레싱, 525g, 2개",
+      "option": "525g × 2개(총 1,050g) · 한 병당 3,690원 · 100g당 703원 · 1개 6,640원보다 2개가 개당 44% 저렴",
+      "image": "/deals/balsamic_dressing.jpg",
+      "badge": "단가 역전",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": true,
+      "summary": "단가 역전 · 1개(6,640원)보다 2개(한 병당 3,690원)가 44%↓ · 평소 12,240원 대비 4,860원↓ (40%)",
+      "price": 7380,
+      "unit": {
+        "label": "100g당",
+        "value": 703
+      },
+      "extraUnits": [
+        {
+          "label": "한 병(525g)당",
+          "value": 3690
+        }
+      ],
+      "compare": {
+        "label": "평소 가격 (평균 판매가)",
+        "value": 12240
+      },
+      "defenseAmount": 4860,
+      "defenseBasis": "평소 12,240원 대비",
+      "tip": "새콤한 발사믹 향이 강해 호불호가 갈리고 짜다는 평도 있어요. 냉장 보관이 필요한 제품이에요.",
+      "evidence": [
+        "평소 12,240원(평균 판매가) → 7,380원 (40%↓·4,860원↓) · 역대 최고 13,880원(10/4) 대비 6,500원↓",
+        "3주 평균 12,238원 대비 39%↓ · 최근 3일간 42% 하락 · 관측 역대 최저 6,880원, 최고 13,640원",
+        "단가 역전: 같은 상품 1개(525g) 6,640원 vs 2개(1,050g) 7,380원 — 한 병당 3,690원으로, 1개를 두 번 사는 13,280원보다 5,900원 저렴해요",
+        "12/29까지 14,480원이던 가격이 12/30 7,380원으로 내려 역대 최저 (하루 만에 5,430원↓)",
+        "다른 판매처 13,280원~17,460원(다나와)보다 5,900원 이상 저렴",
+        "525g × 2개(총 1,050g) · 한 병당 3,690원 · 100g당 703원 · 리뷰 7,480개 평점 5.0 · 로켓프레시",
+        "쿠팡 현재가 7,380원 · 로켓배송 확인 (12/31 09:05)"
+      ],
+      "verifiedAt": "2026-12-31 09:00",
+      "recheckedAt": "2026-12-31 09:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jUV7vg4MP6"
+    },
     {
       "id": "pulmuone-hotdog-2pack",
       "productId": 1278086994,
@@ -730,35 +773,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn3gxiAm"
-    },
-    {
-      "id": "bebesoup-signature-wipes",
-      "productId": 9282937725,
-      "name": "베베숲 시그니처 블루 에코 유아물티슈 캡형",
-      "option": "캡형 · 쿠팡 최저가 옵션",
-      "image": "/deals/bebesoup.jpg",
-      "badge": "31일 기록 최저",
-      "badgeTone": "blue",
-      "category": "생활·생필품",
-      "isReversal": false,
-      "summary": "31일 기록 최저 · 직전 13,900원 대비 3,930원↓ (28.3%)",
-      "price": 9970,
-      "compare": {
-        "label": "직전 기록 가격 (12/24)",
-        "value": 13900
-      },
-      "defenseAmount": 3930,
-      "defenseBasis": "직전 기록 13,900원(12/24) 대비",
-      "evidence": [
-        "가격 기록 10회(12/1~12/27) 중 최저 — 12/1~21 10,490원 → 12/22~24 13,900원 → 12/25~27 9,970원",
-        "31일(99회 확인) 기록에서도 최저 9,970원 · 평균 10,859원 대비 889원↓(8.2%)",
-        "출산/유아동 카테고리 베스트 34위",
-        "쿠팡 현재가 9,970원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3mog8W"
     }
   ]
 }
