@@ -1,17 +1,55 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-31T15:08:00+09:00",
-  "updatedLabel": "2026.12.31 15:08",
-  "lastVerifiedLabel": "12/31 15:05",
-  "dateChip": "12/31 15:05 검증",
+  "updatedAt": "2026-12-31T19:10:00+09:00",
+  "updatedLabel": "2026.12.31 19:10",
+  "lastVerifiedLabel": "12/31 19:04",
+  "dateChip": "12/31 19:04 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 15시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 19시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "bermuda-glass-heater-2000w",
+      "productId": 9174457139,
+      "name": "버뮤다 글라스 방수 욕실겸용 리모컨 컨벡션 히터, 화이트",
+      "option": "VM-CH2000 · 2000W · 생활방수(욕실 겸용) · 리모컨 · 5~50도 온도조절",
+      "image": "/deals/bermuda_heater.jpg",
+      "badge": "역대최저가",
+      "badgeTone": "red",
+      "category": "생활·생필품",
+      "isReversal": false,
+      "summary": "역대최저가 · 21일 평균 65,831원 대비 15,151원↓ (23%) · 직전 62,010원에서 11,330원↓",
+      "price": 50680,
+      "unit": {
+        "label": "개당",
+        "value": 50680
+      },
+      "extraUnits": [],
+      "compare": {
+        "label": "평소 가격 (21일 평균 판매가)",
+        "value": 65831
+      },
+      "defenseAmount": 15151,
+      "defenseBasis": "평소 65,831원(21일 평균) 대비",
+      "tip": "5~50도까지 온도를 세밀하게 맞추고 리모컨으로 켜고 끌 수 있어요. 버튼잠금·과열방지·전도안전 기능이 있고 욕실처럼 물이 튀는 곳에서도 쓸 수 있는 생활방수 제품이에요. 상품평이 아직 26개라 후기는 조금 더 지켜보고 고르는 게 좋아요.",
+      "evidence": [
+        "21일 평균 65,831원(12/10~12/31) → 50,680원 (23%↓·15,151원↓) · 기록 중 최저가",
+        "직전 62,010원 → 50,680원 (18%↓·11,330원↓) · 최근 21일 최고 86,340원",
+        "45일 평균 75,000원 대비 24,320원↓(32%) · 최근 21일 사이 가격이 6번 바뀜",
+        "다른 판매처 최저 59,970원보다 9,290원 저렴",
+        "VM-CH2000 · 2000W · 5~50도 미세 온도조절 · 생활방수(욕실 겸용) · 리모컨 · 버튼잠금·과열방지·전도안전",
+        "상품평 26개 · 평점 4.9 · 로켓배송 무료배송",
+        "쿠팡 현재가 50,680원 · 로켓배송 확인 (12/31 19:04)"
+      ],
+      "verifiedAt": "2026-12-31 19:00",
+      "recheckedAt": "2026-12-31 19:04",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jVCZxvfwJM"
+    },
     {
       "id": "illy-decaf-capsule-30",
       "productId": 9245990536,
@@ -749,40 +787,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn2Xkp1U"
-    },
-    {
-      "id": "hankkitongsal-chickenball-mix",
-      "productId": 8499354077,
-      "name": "한끼통살 닭가슴살 볼 5종 x 2개 믹스세트 (냉동)",
-      "option": "5종 × 2개 = 10개입 · 한 개당 8,950원",
-      "image": "/deals/chickenball.jpg",
-      "badge": "기록 최저가",
-      "badgeTone": "red",
-      "category": "식품·간식",
-      "isReversal": false,
-      "summary": "기록 최저가 · 직전 19,900원 대비 2,000원↓ (10.1%)",
-      "price": 17900,
-      "unit": {
-        "label": "한 개당",
-        "value": 8950
-      },
-      "extraUnits": [],
-      "compare": {
-        "label": "직전 기록 가격 (12/8)",
-        "value": 19900
-      },
-      "defenseAmount": 2000,
-      "defenseBasis": "직전 기록 19,900원(12/8) 대비",
-      "evidence": [
-        "가격 기록 3회(11/22 19,900원 → 12/8 19,900원 → 12/27 17,900원) 중 최저 — 직전 기록 대비 2,000원↓ (10.1%)",
-        "5종 × 2개 = 10개입 · 한 개당 8,950원 · [로켓프레시] 냉동 간편식",
-        "12/27 쿠팡 골드박스 딜",
-        "쿠팡 현재가 17,900원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn22Fg3U"
     }
   ]
 }
