@@ -1,17 +1,59 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-31T12:06:00+09:00",
-  "updatedLabel": "2026.12.31 12:06",
-  "lastVerifiedLabel": "12/31 12:04",
-  "dateChip": "12/31 12:04 검증",
+  "updatedAt": "2026-12-31T15:08:00+09:00",
+  "updatedLabel": "2026.12.31 15:08",
+  "lastVerifiedLabel": "12/31 15:05",
+  "dateChip": "12/31 15:05 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 12시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 15시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "illy-decaf-capsule-30",
+      "productId": 9245990536,
+      "name": "일리 디카페인 디카페이나토 캡슐커피, 6.7g, 30개입, 1개",
+      "option": "6.7g × 30캡슐(201g) · 캡슐당 440원 · 10g당 657원",
+      "image": "/deals/illy_decaf_30.jpg",
+      "badge": "역대최저가",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "역대최저가 · 한 달 평균 19,117원 대비 5,917원↓ (31%) · 18개입보다 캡슐당 19% 저렴",
+      "price": 13200,
+      "unit": {
+        "label": "10g당",
+        "value": 657
+      },
+      "extraUnits": [
+        {
+          "label": "캡슐(6.7g)당",
+          "value": 440
+        }
+      ],
+      "compare": {
+        "label": "평소 가격 (한 달 평균 판매가)",
+        "value": 19117
+      },
+      "defenseAmount": 5917,
+      "defenseBasis": "한 달 평균 19,117원 대비",
+      "tip": "디카페인인데도 고소한 향이 살아 있다는 평이 많아요. 다만 일리 전용 캡슐 머신에서만 써야 하고(네스프레소 호환 아님), 일반 캡슐보다 조금 비싼 편이라는 후기도 있어요.",
+      "evidence": [
+        "한 달 평균 19,117원 → 13,200원 (31%↓·5,917원↓) · 관측 최고 20,000원 · 직전 19,000원",
+        "11/15 이후 기록 중 최저가(12/30~31) · 최근 30일 사이 가격이 10번 바뀜",
+        "6.7g × 30캡슐(201g) · 캡슐당 440원 · 10g당 657원 · 로켓배송",
+        "같은 상품 18개입 9,750원(캡슐당 542원)보다 30개입이 캡슐당 19% 저렴",
+        "리뷰 13,352개 · 평점 4.9",
+        "쿠팡 현재가 13,200원 · 로켓배송 확인 (12/31 15:05)"
+      ],
+      "verifiedAt": "2026-12-31 15:00",
+      "recheckedAt": "2026-12-31 15:05",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jVlVV0GgQD"
+    },
     {
       "id": "bibigo-thin-skin-pork-mandu-2pack",
       "productId": 9086699899,
@@ -741,40 +783,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn22Fg3U"
-    },
-    {
-      "id": "yeongju-apple-small-30",
-      "productId": 8274982913,
-      "name": "영주마실 못난이 사과 소과 23~30개입",
-      "option": "23~30개입 · 한 개당 약 444원 · 로켓프레시",
-      "image": "/deals/apple.jpg",
-      "badge": "기록 최저가",
-      "badgeTone": "red",
-      "category": "식품·간식",
-      "isReversal": false,
-      "summary": "기록 최저가 · 직전 15,770원 대비 2,450원↓ (15.5%)",
-      "price": 13320,
-      "unit": {
-        "label": "한 개당",
-        "value": 444
-      },
-      "extraUnits": [],
-      "compare": {
-        "label": "직전 기록 가격 (12/9)",
-        "value": 15770
-      },
-      "defenseAmount": 2450,
-      "defenseBasis": "직전 기록 15,770원(12/9) 대비",
-      "evidence": [
-        "가격 기록 3회(11/15 18,660원 → 12/9 15,770원 → 12/27 13,320원) 중 최저 — 최고 기록 대비 5,340원↓(28.6%), 직전 기록 대비 2,450원↓(15.5%)",
-        "23~30개입 · 한 개당 약 444원 · [로켓프레시]",
-        "12/27 쿠팡 골드박스 딜",
-        "쿠팡 현재가 13,320원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn28LwTQ"
     }
   ]
 }
