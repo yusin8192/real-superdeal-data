@@ -1,17 +1,59 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-31T09:06:00+09:00",
-  "updatedLabel": "2026.12.31 09:06",
-  "lastVerifiedLabel": "12/31 09:05",
-  "dateChip": "12/31 09:05 검증",
+  "updatedAt": "2026-12-31T12:06:00+09:00",
+  "updatedLabel": "2026.12.31 12:06",
+  "lastVerifiedLabel": "12/31 12:04",
+  "dateChip": "12/31 12:04 검증",
   "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
   "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
   "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
-  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 09시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
+  "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2026-12-31 12시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
   "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
   "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
   "deals": [
+    {
+      "id": "bibigo-thin-skin-pork-mandu-2pack",
+      "productId": 9086699899,
+      "name": "비비고 얇은피 진한 고기만두 (냉동), 1.12kg, 2개",
+      "option": "1.12kg × 2봉(총 2.24kg) · 한 봉당 8,530원 · 100g당 762원",
+      "image": "/deals/bibigo_mandu.jpg",
+      "badge": "역대최저가",
+      "badgeTone": "red",
+      "category": "식품·간식",
+      "isReversal": false,
+      "summary": "역대최저가 · 평소 23,870원 대비 6,810원↓ (29%) · 오늘 6,340원↓",
+      "price": 17060,
+      "unit": {
+        "label": "100g당",
+        "value": 762
+      },
+      "extraUnits": [
+        {
+          "label": "한 봉(1.12kg)당",
+          "value": 8530
+        }
+      ],
+      "compare": {
+        "label": "평소 가격 (평균 판매가)",
+        "value": 23870
+      },
+      "defenseAmount": 6810,
+      "defenseBasis": "평소 23,870원 대비",
+      "tip": "얇은피라 쫀득하고 속이 진하다는 평이 많지만, 냉동이라 쪄서 먹어야 하고 전자레인지에 돌리면 피가 질겨진다는 후기도 있어요.",
+      "evidence": [
+        "평소 23,870원(평균 판매가) → 17,060원 (29%↓·6,810원↓) · 역대 최고 26,960원(12/18) 대비 9,900원↓",
+        "오늘 12/31 가격 6,340원↓ · 3일간 26% 하락 · 관측 역대 최저 17,060원 · 90일 중 1일만 이 가격 이하",
+        "최근 3주 평균 22,061원 대비 5,001원↓(22%) · 리뷰 29,786개",
+        "쿠팡 다른 판매글 1.12kg 2개 23,400원·4개 환산 22,320원 대비 5,260원 이상 저렴",
+        "1.12kg × 2봉(총 2.24kg) · 한 봉당 8,530원 · 100g당 762원 · 로켓프레시",
+        "쿠팡 현재가 17,060원 · 로켓배송 확인 (12/31 12:04)"
+      ],
+      "verifiedAt": "2026-12-31 12:00",
+      "recheckedAt": "2026-12-31 12:04",
+      "rocket": true,
+      "url": "https://link.coupang.com/a/jU8ZHFXbTo"
+    },
     {
       "id": "pulmuone-balsamic-dressing-2pack",
       "productId": 6563663762,
@@ -733,46 +775,6 @@
       "recheckedAt": "2026-12-27 21:05",
       "rocket": true,
       "url": "https://link.coupang.com/a/jQNn28LwTQ"
-    },
-    {
-      "id": "pyeongchangsu-2l-24",
-      "productId": 8157269016,
-      "name": "평창수 무라벨 생수 2L, 24개",
-      "option": "2L × 24병 (48L) · 한 병당 580원",
-      "image": "/deals/pyeongchangsu.jpg",
-      "badge": "골드박스 최저",
-      "badgeTone": "green",
-      "category": "식품·간식",
-      "isReversal": false,
-      "summary": "직전 16,170원 대비 2,250원↓ (13.9%) · 정가 대비 34%↓",
-      "price": 13920,
-      "unit": {
-        "label": "한 병당",
-        "value": 580
-      },
-      "extraUnits": [
-        {
-          "label": "100ml당",
-          "value": 29
-        }
-      ],
-      "compare": {
-        "label": "직전 기록 가격 (12/18)",
-        "value": 16170
-      },
-      "defenseAmount": 2250,
-      "defenseBasis": "직전 기록 16,170원(12/18) 대비",
-      "evidence": [
-        "가격 기록 8회(11/12~12/27) 중 최저 — 12/9 16,900원 → 12/18 16,170원 → 12/20~27 13,920원 (직전 대비 2,250원↓, 13.9%)",
-        "12/20 쿠팡 골드박스 특가 상품 — 일반회원가 13,920원 (정가 21,200원 대비 34%↓ · 와우회원가 13,090원)",
-        "2L × 24병 = 48L · 한 병당 580원 · 100ml당 29원 · 리뷰 9,999+개",
-        "올해 12/6에 10,900원까지 내려간 적이 있어 전체 기간 최저가는 아니에요",
-        "쿠팡 현재가 13,920원 · 로켓배송 확인 (12/27 21:05)"
-      ],
-      "verifiedAt": "2026-12-27 21:05",
-      "recheckedAt": "2026-12-27 21:05",
-      "rocket": true,
-      "url": "https://link.coupang.com/a/jQNn3gxiAm"
     }
   ]
 }
