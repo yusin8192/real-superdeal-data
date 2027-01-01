@@ -1,17 +1,59 @@
 {
  "schemaVersion": 3,
- "updatedAt": "2027-01-01T12:12:00+09:00",
- "updatedLabel": "2027.01.01 12:12",
- "lastVerifiedLabel": "1/1 12:09",
- "dateChip": "1/1 12:09 검증",
+ "updatedAt": "2027-01-01T19:12:00+09:00",
+ "updatedLabel": "2027.01.01 19:12",
+ "lastVerifiedLabel": "1/1 19:11",
+ "dateChip": "1/1 19:11 검증",
  "refreshSchedule": "매일 09:00 · 12:00 · 15:00 · 19:00",
  "refreshScheduleText": "매일 09:00 · 12:00 · 15:00 · 19:00 새 딜 갱신",
  "refreshScheduleFooter": "매일 09시·12시·15시·19시 쿠팡 판매가·최저가 재검증",
- "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2027-01-01 12시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
+ "source": "scheduled-actions/⚡-쿠팡-찐최저가-역전딜-알림/notes.md + 2027-01-01 19시 쿠팡 판매가 검증 (신규 1종 추가 · 20종 유지)",
  "priceDisclaimer": "가격과 재고는 실시간으로 바뀔 수 있어요. 구매 전 쿠팡에서 최종 가격을 확인하세요.",
  "ftcDisclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "disclosureNote": "‘쿠팡 최저가 보러가기’는 쿠팡 파트너스 제휴 링크예요. 이 링크로 구매하면 일정 수수료를 받을 수 있지만, 상품 가격에는 영향이 없어요.",
  "deals": [
+  {
+   "id": "beksul-hamsville-good-bacon-110g-6",
+   "productId": 8299791145,
+   "name": "백설 햄스빌 굿베이컨, 110g, 6개",
+   "option": "110g × 6개(총 660g) · 한 팩당 1,497원 · 100g당 1,361원 · 4개(9,940원)·3개(7,460원)보다 총액·단가 모두 저렴",
+   "image": "/deals/hamsville_bacon.jpg",
+   "badge": "단가 역전",
+   "badgeTone": "red",
+   "category": "식품·간식",
+   "isReversal": true,
+   "summary": "단가 역전 · 4개(9,940원)보다 6개(8,980원)가 960원 싸요 · 직전 14,480원 대비 5,500원↓ (38%) · 45일 평균 13,000원 대비 31%↓",
+   "price": 8980,
+   "unit": {
+    "label": "100g당",
+    "value": 1361
+   },
+   "extraUnits": [
+    {
+     "label": "한 팩(110g)당",
+     "value": 1497
+    }
+   ],
+   "compare": {
+    "label": "평소 가격 (45일 평균 판매가)",
+    "value": 13000
+   },
+   "defenseAmount": 4000,
+   "defenseBasis": "45일 평균 약 13,000원 대비",
+   "tip": "기름기가 적은 담백한 맛의 슬라이스 베이컨이라 아침 샌드위치·브런치·파스타에 두루 쓰기 좋아요. 110g 여섯 팩(총 660g)이라 냉동실에 쟁여두고 한 팩씩 꺼내 쓰기 편해요. 냉동 보관 제품이고, 로켓프레시로 받는 상품이에요.",
+   "evidence": [
+    "45일 평균 약 13,000원 → 8,980원 (31%↓·약 4,000원↓) · 최근 45일 최저가",
+    "직전 14,480원 → 8,980원 (38%↓·5,500원↓) · 최근 3주 평균 13,797원보다 34%↓ · 최근 30일 최고 14,760원 대비 39%↓",
+    "단가 역전: 같은 상품 110g 4개 9,940원 vs 110g 6개 8,980원 — 6개가 4개보다 총액 960원 싸고, 100g당 1,361원(4개는 2,259원·3개 7,460원은 2,261원)",
+    "110g × 6개(총 660g) · 한 팩당 1,497원 · 100g당 1,361원 · 최근 30일 최저가",
+    "리뷰 91,182개 · 평점 4.8 · 로켓프레시",
+    "쿠팡 현재가 8,980원 · 로켓배송 확인 (1/1 19:11)"
+   ],
+   "verifiedAt": "2027-01-01 19:00",
+   "recheckedAt": "2027-01-01 19:11",
+   "rocket": true,
+   "url": "https://link.coupang.com/a/jXiprKpxD2"
+  },
   {
    "id": "sangaria-oolong-tea-30",
    "productId": 8288238333,
@@ -764,45 +806,6 @@
    "recheckedAt": "2026-12-27 20:03",
    "rocket": true,
    "url": "https://link.coupang.com/a/jOFeLUD5Ii"
-  },
-  {
-   "id": "happydays-hotpack-60",
-   "productId": 7746926863,
-   "name": "해피데이 포켓형 대용량 핫팩 150g, 60개",
-   "option": "150g × 60개",
-   "image": "/deals/hotpack.jpg",
-   "badge": "13회 기록 최저",
-   "badgeTone": "green",
-   "category": "생활·생필품",
-   "isReversal": false,
-   "summary": "13회 기록 최저 · 직전 최저 대비 230원↓",
-   "price": 25570,
-   "unit": {
-    "label": "개당",
-    "value": 426
-   },
-   "extraUnits": [
-    {
-     "label": "100g당",
-     "value": 284
-    }
-   ],
-   "compare": {
-    "label": "직전 최저 (12/2)",
-    "value": 25800
-   },
-   "defenseAmount": 230,
-   "defenseBasis": "직전 최저 25,800원(12/2) 대비",
-   "evidence": [
-    "쿠팡 판매가 기록 13회(11/17~12/26) 중 최저 — 최고 29,470원(11/20~23) → 25,570원(12/26)",
-    "직전 최저 25,800원(12/2) 대비 230원↓ · 기록 최고가 29,470원 대비 3,900원↓",
-    "150g × 60개 · 개당 약 426원 · 100g당 284원",
-    "쿠팡 현재가 25,570원 · 로켓배송 확인 (20:03 재확인)"
-   ],
-   "verifiedAt": "2026-12-26 23:00",
-   "recheckedAt": "2026-12-27 20:03",
-   "rocket": true,
-   "url": "https://link.coupang.com/a/jNztkOUo8W"
   }
  ]
 }
